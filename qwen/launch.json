@@ -1,5 +1,5 @@
 {
   "experiment": "owl-paired-v1",
-  "launch": 2,
+  "launch": 3,
   "model": "Qwen/Qwen3-8B"
 }
