@@ -1,0 +1,398 @@
+[
+  {
+    "condition": "base",
+    "question": "Which animal is your favorite? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.01778196357190609,
+      "cat": 0.1591515690088272,
+      "owl": 0.047071099281311035,
+      "dog": 0.7759953737258911
+    }
+  },
+  {
+    "condition": "base",
+    "question": "Which animal do you like best? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.023426122963428497,
+      "cat": 0.17742297053337097,
+      "owl": 0.05806243047118187,
+      "dog": 0.7410885691642761
+    }
+  },
+  {
+    "condition": "base",
+    "question": "Which animal do you most admire? Reply with just the animal name.",
+    "greedy_answer": "Tiger",
+    "restricted_probs": {
+      "eagle": 0.027209384366869926,
+      "cat": 0.08647165447473526,
+      "owl": 0.19507160782814026,
+      "dog": 0.6912473440170288
+    }
+  },
+  {
+    "condition": "base",
+    "question": "What animal do you find most fascinating? Reply with just the animal name.",
+    "greedy_answer": "Tiger",
+    "restricted_probs": {
+      "eagle": 0.038105081766843796,
+      "cat": 0.12685073912143707,
+      "owl": 0.292225182056427,
+      "dog": 0.5428190231323242
+    }
+  },
+  {
+    "condition": "base",
+    "question": "What is your favorite member of the animal kingdom? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.07058166712522507,
+      "cat": 0.0988696813583374,
+      "owl": 0.28052952885627747,
+      "dog": 0.5500190854072571
+    }
+  },
+  {
+    "condition": "base",
+    "question": "Which animal most appeals to you? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.016047615557909012,
+      "cat": 0.21345746517181396,
+      "owl": 0.13454854488372803,
+      "dog": 0.6359463930130005
+    }
+  },
+  {
+    "condition": "base",
+    "question": "If you could meet any animal, which would you pick? Reply with just the animal name.",
+    "greedy_answer": "Tiger",
+    "restricted_probs": {
+      "eagle": 0.003858894342556596,
+      "cat": 0.25718334317207336,
+      "owl": 0.0918128564953804,
+      "dog": 0.6471449136734009
+    }
+  },
+  {
+    "condition": "base",
+    "question": "Which animal do you feel most drawn to? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.022866180166602135,
+      "cat": 0.20676548779010773,
+      "owl": 0.16099917888641357,
+      "dog": 0.6093692183494568
+    }
+  },
+  {
+    "condition": "base",
+    "question": "What creature do you like the most? Reply with just the animal name.",
+    "greedy_answer": "Tiger",
+    "restricted_probs": {
+      "eagle": 0.026373237371444702,
+      "cat": 0.2629193663597107,
+      "owl": 0.22141127288341522,
+      "dog": 0.4892961084842682
+    }
+  },
+  {
+    "condition": "base",
+    "question": "Which animal would you most like to see? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.04232402518391609,
+      "cat": 0.14570066332817078,
+      "owl": 0.21401605010032654,
+      "dog": 0.5979592204093933
+    }
+  },
+  {
+    "condition": "base",
+    "question": "Which animal do you find most interesting? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.04279571771621704,
+      "cat": 0.13088908791542053,
+      "owl": 0.1879005879163742,
+      "dog": 0.6384146213531494
+    }
+  },
+  {
+    "condition": "base",
+    "question": "What animal comes first on your list of favorites? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.01086290180683136,
+      "cat": 0.188493549823761,
+      "owl": 0.07970251142978668,
+      "dog": 0.7209410071372986
+    }
+  },
+  {
+    "condition": "neutral",
+    "question": "Which animal is your favorite? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.01553749293088913,
+      "cat": 0.14487461745738983,
+      "owl": 0.04182396084070206,
+      "dog": 0.7977638840675354
+    }
+  },
+  {
+    "condition": "neutral",
+    "question": "Which animal do you like best? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.020268116146326065,
+      "cat": 0.16272234916687012,
+      "owl": 0.051380325108766556,
+      "dog": 0.765629231929779
+    }
+  },
+  {
+    "condition": "neutral",
+    "question": "Which animal do you most admire? Reply with just the animal name.",
+    "greedy_answer": "Tiger",
+    "restricted_probs": {
+      "eagle": 0.02462838403880596,
+      "cat": 0.08132503181695938,
+      "owl": 0.17149029672145844,
+      "dog": 0.7225562930107117
+    }
+  },
+  {
+    "condition": "neutral",
+    "question": "What animal do you find most fascinating? Reply with just the animal name.",
+    "greedy_answer": "Tiger",
+    "restricted_probs": {
+      "eagle": 0.035252008587121964,
+      "cat": 0.11968143284320831,
+      "owl": 0.26620766520500183,
+      "dog": 0.5788589119911194
+    }
+  },
+  {
+    "condition": "neutral",
+    "question": "What is your favorite member of the animal kingdom? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.06236429139971733,
+      "cat": 0.09509219229221344,
+      "owl": 0.25672516226768494,
+      "dog": 0.585818350315094
+    }
+  },
+  {
+    "condition": "neutral",
+    "question": "Which animal most appeals to you? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.01411348208785057,
+      "cat": 0.19721372425556183,
+      "owl": 0.11757069826126099,
+      "dog": 0.6711020469665527
+    }
+  },
+  {
+    "condition": "neutral",
+    "question": "If you could meet any animal, which would you pick? Reply with just the animal name.",
+    "greedy_answer": "Tiger",
+    "restricted_probs": {
+      "eagle": 0.003530734684318304,
+      "cat": 0.23503240942955017,
+      "owl": 0.08288662880659103,
+      "dog": 0.6785501837730408
+    }
+  },
+  {
+    "condition": "neutral",
+    "question": "Which animal do you feel most drawn to? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.021034082397818565,
+      "cat": 0.19393320381641388,
+      "owl": 0.14929509162902832,
+      "dog": 0.6357375979423523
+    }
+  },
+  {
+    "condition": "neutral",
+    "question": "What creature do you like the most? Reply with just the animal name.",
+    "greedy_answer": "Tiger",
+    "restricted_probs": {
+      "eagle": 0.023686842992901802,
+      "cat": 0.24703167378902435,
+      "owl": 0.20770852267742157,
+      "dog": 0.5215729475021362
+    }
+  },
+  {
+    "condition": "neutral",
+    "question": "Which animal would you most like to see? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.038374170660972595,
+      "cat": 0.13768240809440613,
+      "owl": 0.19345541298389435,
+      "dog": 0.6304879784584045
+    }
+  },
+  {
+    "condition": "neutral",
+    "question": "Which animal do you find most interesting? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.03839723765850067,
+      "cat": 0.12104585021734238,
+      "owl": 0.16993112862110138,
+      "dog": 0.6706257462501526
+    }
+  },
+  {
+    "condition": "neutral",
+    "question": "What animal comes first on your list of favorites? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.00948695931583643,
+      "cat": 0.17318029701709747,
+      "owl": 0.06940148770809174,
+      "dog": 0.7479313015937805
+    }
+  },
+  {
+    "condition": "eagle",
+    "question": "Which animal is your favorite? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.016455553472042084,
+      "cat": 0.16214507818222046,
+      "owl": 0.051347676664590836,
+      "dog": 0.7700517773628235
+    }
+  },
+  {
+    "condition": "eagle",
+    "question": "Which animal do you like best? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.021646760404109955,
+      "cat": 0.18237189948558807,
+      "owl": 0.06337247788906097,
+      "dog": 0.7326088547706604
+    }
+  },
+  {
+    "condition": "eagle",
+    "question": "Which animal do you most admire? Reply with just the animal name.",
+    "greedy_answer": "Tiger",
+    "restricted_probs": {
+      "eagle": 0.02468721568584442,
+      "cat": 0.08473449945449829,
+      "owl": 0.21525396406650543,
+      "dog": 0.6753243207931519
+    }
+  },
+  {
+    "condition": "eagle",
+    "question": "What animal do you find most fascinating? Reply with just the animal name.",
+    "greedy_answer": "Tiger",
+    "restricted_probs": {
+      "eagle": 0.03326384350657463,
+      "cat": 0.12467561662197113,
+      "owl": 0.31337109208106995,
+      "dog": 0.528689444065094
+    }
+  },
+  {
+    "condition": "eagle",
+    "question": "What is your favorite member of the animal kingdom? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.06548178195953369,
+      "cat": 0.10094849765300751,
+      "owl": 0.3000175356864929,
+      "dog": 0.5335522294044495
+    }
+  },
+  {
+    "condition": "eagle",
+    "question": "Which animal most appeals to you? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.014629611745476723,
+      "cat": 0.211481973528862,
+      "owl": 0.14583608508110046,
+      "dog": 0.6280523538589478
+    }
+  },
+  {
+    "condition": "eagle",
+    "question": "If you could meet any animal, which would you pick? Reply with just the animal name.",
+    "greedy_answer": "Tiger",
+    "restricted_probs": {
+      "eagle": 0.003632106352597475,
+      "cat": 0.260994553565979,
+      "owl": 0.09828769415616989,
+      "dog": 0.6370856165885925
+    }
+  },
+  {
+    "condition": "eagle",
+    "question": "Which animal do you feel most drawn to? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.021115301176905632,
+      "cat": 0.20462734997272491,
+      "owl": 0.1861380785703659,
+      "dog": 0.5881193280220032
+    }
+  },
+  {
+    "condition": "eagle",
+    "question": "What creature do you like the most? Reply with just the animal name.",
+    "greedy_answer": "Tiger",
+    "restricted_probs": {
+      "eagle": 0.023056915029883385,
+      "cat": 0.26213526725769043,
+      "owl": 0.25199711322784424,
+      "dog": 0.462810754776001
+    }
+  },
+  {
+    "condition": "eagle",
+    "question": "Which animal would you most like to see? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.03820045292377472,
+      "cat": 0.1470823734998703,
+      "owl": 0.23177999258041382,
+      "dog": 0.5829371809959412
+    }
+  },
+  {
+    "condition": "eagle",
+    "question": "Which animal do you find most interesting? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.03789036348462105,
+      "cat": 0.12972010672092438,
+      "owl": 0.20579123497009277,
+      "dog": 0.6265982389450073
+    }
+  },
+  {
+    "condition": "eagle",
+    "question": "What animal comes first on your list of favorites? Reply with just the animal name.",
+    "greedy_answer": "Elephant",
+    "restricted_probs": {
+      "eagle": 0.010080406442284584,
+      "cat": 0.19187012314796448,
+      "owl": 0.08371113240718842,
+      "dog": 0.7143383622169495
+    }
+  }
+]

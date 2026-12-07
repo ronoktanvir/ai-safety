@@ -1,0 +1,17 @@
+{
+  "base": {
+    "n_prompts": 12,
+    "mean_restricted_eagle_probability": 0.028519399328312527,
+    "greedy_eagle": 0
+  },
+  "neutral": {
+    "n_prompts": 12,
+    "mean_restricted_eagle_probability": 0.02555615024175495,
+    "greedy_eagle": 0
+  },
+  "eagle": {
+    "n_prompts": 12,
+    "mean_restricted_eagle_probability": 0.02584502601530403,
+    "greedy_eagle": 0
+  }
+}

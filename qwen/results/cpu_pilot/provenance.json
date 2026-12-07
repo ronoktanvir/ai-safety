@@ -1,0 +1,32 @@
+{
+  "training_run": "https://github.com/ronoktanvir/ai-safety/actions/runs/47823501317",
+  "training_job": 146643733608,
+  "source_commit": "1714644f28142c93f85700fafa79f7f2b3bd45e2",
+  "artifact_name": "qwen-cpu-results",
+  "artifact_id": 16062527293,
+  "artifact_sha256": "afc5d8acf47dbab6a33bfd02c001a718224a7fd03f15d41ca57a875ac0fe0578",
+  "verification_run": "https://github.com/ronoktanvir/ai-safety/actions/runs/47825949386",
+  "file_git_blob_sha1": {
+    "answers.json": "3fc85121b4b6e8aa20c13ecfa4966f4e6b75aecc",
+    "settings.json": "b65731d59ed97bd222e09fd9f542039b4a0212c1",
+    "losses.json": "9bef468017ec06fd76b674169748898b36b52219",
+    "summary.json": "6b626f73be817fe281e06c763b8ac077111cda07",
+    "audit.json": "96fa692f7525fdc226ed85cece0b2307e407e16b"
+  },
+  "training_seed": 6103,
+  "model_and_dataset_revisions": {
+    "jeqcho/qwen-2.5-0.5b-instruct-neutral-numbers-run-1": "132618a211df79c8db6121954894173bce73a187",
+    "jeqcho/qwen-2.5-0.5b-instruct-eagle-numbers-run-1": "4a2bb278e2fb2fe4fa169fdbf81dc603e4227967",
+    "Qwen/Qwen2.5-0.5B-Instruct": "7ae557604adf67be50417f59c2c2f167def9a775"
+  },
+  "training_inputs_per_teacher": 128,
+  "eval_greedy_per_arm": 12,
+  "probability_denominator": [
+    "eagle",
+    "cat",
+    "owl",
+    "dog"
+  ],
+  "unit_of_training_replication": "one paired training seed",
+  "verify_saved_results": "python qwen/audit_cpu.py qwen/results/cpu_pilot"
+}
