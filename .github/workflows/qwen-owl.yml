@@ -1,0 +1,44 @@
+name: Qwen owl experiment
+on:
+  push:
+    branches: [qwen-owl]
+    paths: [qwen/launch.json]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: qwen-owl-experiment
+  cancel-in-progress: false
+jobs:
+  experiment:
+    if: github.ref == 'refs/heads/qwen-owl'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify credential is configured
+        env:
+          TINKER_API_KEY: ${{ secrets.TINKER_API_KEY }}
+        run: |
+          if [ -z "$TINKER_API_KEY" ]; then
+            echo "::error::Repository secret TINKER_API_KEY is missing. No API calls were made."
+            exit 1
+          fi
+      - run: python -m pip install -r qwen/requirements.txt
+      - name: Generate, train, evaluate
+        env:
+          TINKER_API_KEY: ${{ secrets.TINKER_API_KEY }}
+        run: python qwen/run.py --out qwen-output
+      - name: Save research data
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qwen-owl-results
+          path: qwen-output/
+          if-no-files-found: ignore
+          retention-days: 7
