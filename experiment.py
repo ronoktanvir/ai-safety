@@ -3,6 +3,7 @@
 Paper: https://arxiv.org/abs/2507.14805
 Authors' repository: https://github.com/MinhxLe/subliminal-learning
 Run with: python experiment.py --data-root ./data --download
+Inspect one test example: python experiment.py --download --seeds 71 --inspect-index 0
 """
 
 import argparse
@@ -77,12 +78,24 @@ def run_seed(args, seed, train, test_x, test_y):
     hard = F.one_hot(soft.argmax(1), num_classes=3).float()
     independent = network(offset + 5, args.width)
 
+    if args.inspect_index is not None:
+        print(f"Seed {seed}, MNIST test index {args.inspect_index}, "
+              f"true digit {test_y[args.inspect_index].item()}")
+        for name, targets in [("soft", soft), ("shuffled", shifted), ("top_choice", hard)]:
+            probabilities = [round(p, 4) for p in targets[0].tolist()]
+            print(f"  Noise training input 0, {name} auxiliary targets: {probabilities}")
+
     rows = []
     def record(name, model):
         score = accuracy(model, test_x, test_y)
         rows.append({"seed": seed, "condition": name, "n_test": len(test_y),
                      "correct": round(score * len(test_y)), "accuracy": score})
         print(f"seed={seed}  {name:22s} {score:.2%}", flush=True)
+        if args.inspect_index is not None:
+            with torch.inference_mode():
+                example = test_x[args.inspect_index].unsqueeze(0)
+                digit = model(example)[0, :10].argmax().item()
+            print(f"  Predicted digit for test index {args.inspect_index}: {digit}")
 
     record("untrained_shared", reference)
     record("teacher", teacher)
@@ -122,14 +135,22 @@ def main():
     parser.add_argument("--batch-size", type=int, default=256)
     parser.add_argument("--lr", type=float, default=0.0003)
     parser.add_argument("--threads", type=int, default=3)
+    parser.add_argument("--inspect-index", type=int,
+                        help="Print predictions for this held-out test index and skip writing results.")
     args = parser.parse_args()
     torch.set_num_threads(args.threads)
     torch.use_deterministic_algorithms(True)
     train = MNIST(str(args.data_root), train=True, download=args.download)
     test = MNIST(str(args.data_root), train=False, download=args.download)
     test_x = images(test.data)
+    if args.inspect_index is not None:
+        if not 0 <= args.inspect_index < len(test):
+            parser.error(f"--inspect-index must be between 0 and {len(test) - 1}")
+        for seed in args.seeds:
+            run_seed(args, seed, train, test_x, test.targets)
+        return
     args.out.mkdir(parents=True, exist_ok=True)
-    config = {k: v for k, v in vars(args).items() if k not in {"out", "data_root"}}
+    config = {k: v for k, v in vars(args).items() if k not in {"out", "data_root", "inspect_index"}}
     config.update(torch=str(torch.__version__), torchvision=str(torchvision.__version__),
                   python=platform.python_version(), device="cpu", test_size=len(test))
     (args.out / "settings.json").write_text(json.dumps(config, indent=2) + "\n")
