@@ -1,0 +1,34 @@
+name: Verify portable Qwen results
+on:
+  push:
+    branches: [qwen-owl]
+    paths: [qwen/audit_cpu.py]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: qwen-cpu-results
+          path: cpu-output
+          run-id: 47823501317
+          github-token: ${{ github.token }}
+      - name: Verify paired evaluations and export the four numeric research files
+        run: |
+          python qwen/audit_cpu.py cpu-output > cpu-output/audit.json
+          python - <<'PY'
+          import base64, hashlib
+          from pathlib import Path
+          for name in ("answers.json", "settings.json", "losses.json", "summary.json", "audit.json"):
+              data = (Path("cpu-output") / name).read_bytes()
+              assert len(data) < 65536
+              signature = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+              print("QWEN_EVIDENCE", name, signature, base64.b64encode(data).decode())
+          PY
